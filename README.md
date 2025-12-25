@@ -207,8 +207,4 @@ Manejo de imágenes remoto y local.
 
 Gestión de ciclo de vida de pedidos implementada.
 
-
-
-
-
-DUOC UC – Ingeniería en Informática (2025)
+Hawk Durant (2025)
